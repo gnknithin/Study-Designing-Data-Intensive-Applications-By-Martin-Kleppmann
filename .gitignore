@@ -1,0 +1,18 @@
+# OS Junk
+.DS_Store
+Thumbs.db
+ehthumbs.db
+
+# VS Code Local State & Noise
+.vscode/*.log
+.vscode/launch.json
+.vscode/tasks.json
+
+# Local Environment & Output Directories
+*.log
+.env
+.cache/
+bin/
+dist/
+*.exe
+*.out
