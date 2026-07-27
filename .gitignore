@@ -4,9 +4,12 @@ Thumbs.db
 ehthumbs.db
 
 # VS Code Local State & Noise
-.vscode/*.log
-.vscode/launch.json
-.vscode/tasks.json
+
+# Ignore the entire .vscode folder
+.vscode/**/*
+# Do NOT ignore these specific configuration files
+!.vscode/settings.json
+!.vscode/extensions.json
 
 # Local Environment & Output Directories
 *.log
