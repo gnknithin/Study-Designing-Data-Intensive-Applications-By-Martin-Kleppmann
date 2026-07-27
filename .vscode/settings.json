@@ -1,0 +1,22 @@
+{
+    "editor.wordWrap": "on",
+    "editor.quickSuggestions": {
+        "comments": "on",
+        "strings": "on",
+        "other": "on"
+    },
+    "[markdown]": {
+        "editor.defaultFormatter": "yzhang.markdown-all-in-one",
+        "editor.formatOnSave": true,
+        "editor.wordWrap": "on"
+    },
+    "markdown-preview-enhanced.enableScriptExecution": true,
+    "markdown-preview-enhanced.mermaidTheme": "default",
+    "search.exclude": {
+        "**/.git": true,
+        "**/node_modules": true,
+        "**/target": true,
+        "**/bin": true,
+        "**/dist": true
+    }
+}
